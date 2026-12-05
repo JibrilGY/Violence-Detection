@@ -1,0 +1,7 @@
+﻿ölçüm,değer,birim
+Sıkıştırılmış video boyutu,9.234031541272998,GiB
+Tüm karelerin tahmini RGB uint8 boyutu,276.4725632965565,GiB
+Tam denetim süresi,20.802570747499992,dakika
+Denetimde ortalama işlenen kare,192.28392723917122,kare/sn
+"Tek batch giriş tensörü, uint8",18.375,MiB
+"Tek batch giriş tensörü, float32",73.5,MiB
